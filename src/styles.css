@@ -78,3 +78,4 @@
 .btn-reject{color:#b05e51;border:1px solid rgba(176,94,81,.45);background:transparent}
 .btn-reject:hover{background:rgba(176,94,81,.1)}
 @media(max-width:760px){.reviews-public{padding:65px 21px}.reviews-public-head{display:block}.reviews-public-head>.btn{margin-top:8px}.public-review-grid{grid-template-columns:1fr}.public-review-card{min-height:0}.review-client-layout{grid-template-columns:1fr}.review-client-form{padding:19px}.admin-review-card{padding:15px}.admin-review-fields{grid-template-columns:1fr 1fr}.admin-review-fields .wide{grid-column:1/-1}.review-admin-actions .btn{flex:1}.review-admin-heading{gap:8px}.review-admin-heading .eyebrow{font-size:8px}}
+.turnstile-wrap{display:grid;gap:6px;justify-items:start;padding:4px 0 8px;min-height:78px}.turnstile-wrap>div{min-height:65px}.turnstile-wrap small{font-size:11px;color:var(--muted)}
