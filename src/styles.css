@@ -109,3 +109,16 @@
 @media(max-width:760px){.catalog-stats{grid-template-columns:1fr 1fr}.catalog-admin-card{padding:16px}.catalog-admin-card .row-between{align-items:flex-start;flex-direction:column}.catalog-service-row{align-items:flex-start;flex-direction:column}.catalog-service-row strong{text-align:left}.catalog-offer-strip{align-items:flex-start;flex-direction:column}}
 .btn-delete{border:1px solid rgba(176,94,81,.5);background:transparent;color:#c46d61}.btn-delete:hover{background:rgba(176,94,81,.12)}.admin-row-actions,.booking-admin-actions,.booking-contact-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.admin-row-actions .btn,.booking-admin-actions .btn,.booking-contact-actions .btn{min-height:38px;padding:8px 12px;font-size:13px}.booking-edit-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;padding:15px;margin:10px 0;border:1px solid var(--line);background:var(--surface-2)}.booking-edit-form label{display:grid;gap:6px;color:var(--muted);font-size:13px}.booking-edit-form input,.booking-edit-form textarea{width:100%;padding:10px;background:var(--field);color:var(--text);border:1px solid var(--line)}.booking-edit-form .wide{grid-column:1/-1}.booking-contact-actions{padding:8px 0;border-bottom:1px solid var(--line)}.service-create-form{margin-bottom:14px}.service-create-form .btn{justify-self:start}
 @media(max-width:760px){.admin-row-actions{width:100%}.admin-row-actions .btn{flex:1}.booking-edit-form{grid-template-columns:1fr}.booking-edit-form .wide{grid-column:auto}.booking-contact-actions .btn,.booking-admin-actions .btn{flex:1}}
+
+/* Admin-managed public gallery categories */
+.gallery-admin-tools{display:grid;align-content:start;gap:14px;min-width:0}
+.gallery-category-manager{padding:22px}
+.gallery-category-manager h3{margin:8px 0;font-size:23px}
+.gallery-category-manager>p{font-size:11px;color:var(--muted);line-height:1.6;margin:0 0 13px}
+.gallery-category-form{display:flex;gap:8px;align-items:stretch}
+.gallery-category-form input{flex:1;min-width:0;background:var(--field);color:var(--text);border:1px solid var(--line);padding:11px 12px;font-size:11px}
+.gallery-category-form .btn{min-height:42px;padding:9px 13px;font-size:10px}
+.gallery-category-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:13px}
+.gallery-category-chips span{border:1px solid var(--line);border-radius:20px;padding:5px 9px;color:var(--muted);font-size:9px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:760px){.gallery-category-manager{padding:17px}.gallery-category-form{align-items:stretch}.gallery-category-form .btn{padding:8px 10px}}
