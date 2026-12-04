@@ -5,8 +5,8 @@ import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Aperture, CalendarDays,
 const API = import.meta.env.VITE_API_URL || 'http://localhost:4000/api';
 const WA = import.meta.env.VITE_WHATSAPP_NUMBER || '254790225424';
 // Source photography and logo are served from the Fexxie Pictures reference site.
-const sourcePhoto = (id) => `https://sites.google.com/sitesv-images-rt/${id}=w1600`;
-const fexxieLogo = 'https://sites.google.com/sitesv-images-rt/APXyLQfx7FEc3OYXBUhsREwPgbNRwtfWnQUeo4juDmXBm8fX4qQvgImVNnrXMiETeFdTbDm5MHCcIocAQpx60lAQ4BrnfYLxEq54ulLSqC5kJhXiAQ6CQVd4eTrLYXK62njyO-4VyHMS2fIOlbAp1GQbxA4We2v5OmX6sDrwERJtwg0uvkPPg07lWUE7j6Y2nIc=w1200';
+const sourcePhoto = (id) => `https://sites.google.com/sitesv-images-rt/${id}=w16383`;
+const fexxieLogo = 'https://sites.google.com/sitesv-images-rt/APXyLQfx7FEc3OYXBUhsREwPgbNRwtfWnQUeo4juDmXBm8fX4qQvgImVNnrXMiETeFdTbDm5MHCcIocAQpx60lAQ4BrnfYLxEq54ulLSqC5kJhXiAQ6CQVd4eTrLYXK62njyO-4VyHMS2fIOlbAp1GQbxA4We2v5OmX6sDrwERJtwg0uvkPPg07lWUE7j6Y2nIc=w16383';
 const portfolioPhotos = {
   wedding1: sourcePhoto('APXyLQeA6xZGnqCD4dDkFMSA6_vVo3GW2uf_q0QZuBOYr17c_Gn5uh20FIwzAzrA0UOZuymaOFYNMkkOxoBjaLhVa3y-qGmfpD6dxRQh-NQut_XnAdEUF2KDGks093MphXyKJAZhxmUL1mic3aB8GHT_tGvy7r7hOqPTRbBRvmCnsjfPJD7cKM15doL9vPHy'),
   wedding2: sourcePhoto('APXyLQe_7whsU-j_oADMsrKO164s5z1Yqsc8DvpKYZLQ_CTQCOJ086nrroRa2Px69BNgW-r65FpCXXq1NYiLQ2Ry0LGawEIuNS1yNhVV2cLjWjlAkfl9_bmooft9kfngVMArCxIDQ511ak6C4dyVVey3AessTV175aOCkc11IRtCfpkpNfWo3CyPcdbkqfsh1Oc'),
