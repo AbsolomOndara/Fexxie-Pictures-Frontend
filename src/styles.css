@@ -122,3 +122,31 @@
 .gallery-category-chips span{border:1px solid var(--line);border-radius:20px;padding:5px 9px;color:var(--muted);font-size:9px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:760px){.gallery-category-manager{padding:17px}.gallery-category-form{align-items:stretch}.gallery-category-form .btn{padding:8px 10px}}
+
+/* Published offers appear as independent hero ads without replacing its slideshow */
+.hero-offer-ad{position:absolute;z-index:3;right:8%;top:27%;width:min(330px,27vw);max-height:64%;overflow:hidden;background:rgba(17,15,12,.88);border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 60px rgba(0,0,0,.34);backdrop-filter:blur(12px);color:#fff}
+.hero-offer-image{width:100%;height:130px;object-fit:cover}
+.hero-offer-body{padding:18px 20px 20px}
+.hero-offer-label{display:flex;align-items:center;gap:6px;color:#e2c18e;font-size:9px;letter-spacing:.11em;font-weight:700}
+.hero-offer-body>small{display:block;margin-top:12px;color:rgba(255,255,255,.67);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero-offer-body h2{font-size:clamp(23px,2vw,31px);line-height:1.08;margin:7px 0 9px;color:#fff}
+.hero-offer-body>p{font-size:11px;line-height:1.55;color:rgba(255,255,255,.75);margin:0 0 14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hero-offer-body>a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:11px;border-top:1px solid rgba(255,255,255,.2);color:#e2c18e;font-size:10px;font-weight:700}
+.hero:has(.hero-offer-ad) .hero-quote-cta{top:13%}
+@media(max-width:1050px){.hero-offer-ad{right:6%;width:min(300px,29vw)}.hero-content{width:min(54%,600px)}}
+@media(max-width:760px){.hero-content{width:auto}.hero-offer-ad{top:84px;left:20px;right:68px;width:auto;max-height:none;display:flex;align-items:stretch}.hero-offer-image{width:76px;height:auto;min-height:74px;object-fit:cover;flex:none}.hero-offer-body{padding:10px 12px;min-width:0}.hero-offer-label{font-size:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hero-offer-body>small{font-size:7px;margin-top:3px}.hero-offer-body h2{font-size:15px;line-height:1.1;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hero-offer-body>p{display:none}.hero-offer-body>a{padding-top:3px;margin-top:4px;border-top:0;font-size:8px}.hero:has(.hero-offer-ad) .hero-quote-cta{top:84px;right:17px;padding:9px;font-size:8px;gap:5px}.hero:has(.hero-offer-ad) .hero-quote-cta svg{width:14px}.hero:has(.hero-offer-ad) .hero-mobile-dots{top:43%}}
+@media(max-width:390px){.hero-offer-ad{left:12px;right:62px}.hero-offer-body{padding:8px}.hero-offer-image{width:62px}.hero-offer-label{font-size:6px}}
+
+/* Search controls for public and admin gallery browsing */
+.gallery-toolbar{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-bottom:24px}
+.gallery-toolbar .filter-row{flex:1;min-width:min(100%,450px);flex-wrap:wrap;margin:0}
+.gallery-search{display:flex;align-items:center;gap:9px;min-height:39px;padding:0 12px;border:1px solid var(--line);color:var(--muted);background:var(--surface);min-width:220px}
+.gallery-search input{width:100%;min-width:0;background:transparent;border:0;outline:0;color:var(--text);font-size:11px}
+.gallery-search input::placeholder{color:var(--muted)}
+.gallery-result-count{color:var(--muted);font-size:10px;white-space:nowrap}
+.gallery-no-results{min-height:180px;border:1px dashed var(--line);display:grid;place-content:center;justify-items:center;gap:9px;color:var(--gold);text-align:center;padding:20px}
+.gallery-no-results p{margin:0;color:var(--muted);font-size:12px}
+.gallery-admin-results{min-width:0}
+.admin-gallery-search{margin:0 0 13px;max-width:100%}
+.admin-gallery-search>span:last-child{font-size:9px;white-space:nowrap}
+@media(max-width:760px){.gallery-toolbar{gap:10px}.gallery-toolbar .filter-row{min-width:100%}.gallery-toolbar .gallery-search{width:100%;min-width:0}.gallery-result-count{margin-left:auto}}
