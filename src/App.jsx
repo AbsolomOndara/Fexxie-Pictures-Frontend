@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Aperture, CalendarDays, Camera, Check, ChevronDown, ChevronLeft, ChevronRight, Clock3, CloudUpload, Eye, EyeOff, Heart, Image as ImageIcon, Menu, MessageCircle, Moon, Play, Plus, Quote, Send, Shield, Sparkles, Star, Sun, Upload, UserRound, WandSparkles, X, LogOut } from 'lucide-react';
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:4000/api';
+const configuredApiBase = (import.meta.env.VITE_API_URL || 'http://localhost:4000/api').trim().replace(/\/+$/, '');
+// Accept either the Render service origin or an origin already ending in /api.
+// This also collapses accidental /api/api paths that cause auth 404s in production.
+const API = `${configuredApiBase.replace(/(?:\/api)+$/i, '')}/api`;
 const WA = import.meta.env.VITE_WHATSAPP_NUMBER || '254790225424';
 const TURNSTILE_SITE_KEY = import.meta.env.VITE_TURNSTILE_SITE_KEY || '';
 let turnstileScriptPromise;
